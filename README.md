@@ -1,10 +1,10 @@
-# 🚀 Enterprise URL Shortener with Real-Time Analytics
+#  Enterprise URL Shortener with Real-Time Analytics
 
 A high-performance, production-grade URL Shortener and Analytics system designed to demonstrate core Computer Science and System Design concepts. Built with **Next.js**, **Express**, **PostgreSQL**, **Chart.js**, and **Tailwind CSS**.
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Base62 ID Conversion Algorithm**: Maps 64-bit auto-incrementing integer IDs to Base62 short codes. Guaranteed uniqueness with **zero hash collisions** and zero DB retry loops.
 - **High Capacity**: Supports up to **56.8 Billion** unique short codes with just 6 characters.
@@ -16,7 +16,7 @@ A high-performance, production-grade URL Shortener and Analytics system designed
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend**: Next.js (App Router), React, Tailwind CSS, Chart.js (`react-chartjs-2`), Lucide Icons
 - **Backend**: Express.js (REST API), Node.js
@@ -26,7 +26,7 @@ A high-performance, production-grade URL Shortener and Analytics system designed
 
 ---
 
-## 🗄️ Database Schema DDL
+##  Database Schema DDL
 
 ```sql
 -- Core URL mapping table
@@ -54,7 +54,7 @@ CREATE INDEX idx_clicks_url_id_clicked_at ON clicks(url_id, clicked_at DESC);
 
 ---
 
-## 🚦 REST API Documentation
+##  REST API Documentation
 
 ### 1. Shorten URL
 `POST /api/shorten`
@@ -112,7 +112,7 @@ Issues an **HTTP 302 Temporary Redirect** to the destination long URL while asyn
 
 ---
 
-## 💡 Key System Design Decisions
+##  Key System Design Decisions
 
 | Question | Design Decision & Interview Answer |
 | :--- | :--- |
@@ -123,7 +123,7 @@ Issues an **HTTP 302 Temporary Redirect** to the destination long URL while asyn
 
 ---
 
-## 💻 Local Setup Instructions
+##  Local Setup Instructions
 
 1. **Clone repository**:
    ```bash
